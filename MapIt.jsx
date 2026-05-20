@@ -2,7 +2,7 @@ import { useState, useRef, useEffect, useCallback } from "react";
 import { Send, ArrowRight, RefreshCw, CheckCircle2, AlertCircle, Users, Wrench, TrendingUp, Bot, FileText, GitBranch, Mic, Volume2, VolumeX, Download, Copy, Check, Pencil, BookOpen, Trash2, X, Save } from "lucide-react";
 
 const API_URL = "https://api.anthropic.com/v1/messages";
-const MODEL   = "claude-sonnet-4-20250514";
+const MODEL   = "claude-sonnet-4-6";
 
 async function aiCall(messages, system, maxTokens = 1000) {
   const res = await fetch(API_URL, {
