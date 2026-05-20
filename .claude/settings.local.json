@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth *)",
+      "PowerShell(gh auth status 2>&1)",
+      "PowerShell(if \\($LASTEXITCODE -ne 0\\) { \"gh not found or not authenticated\" })"
+    ]
+  }
+}
